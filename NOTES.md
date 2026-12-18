@@ -40,6 +40,20 @@ The line under all seven: **the cost is real, it is decided entirely by prop ide
 exactly countable, and it is invisible to everything between the documentation and CI.** The
 remedy itself is boring and three lines long. That is the whole finding.
 
+## Prior folklore
+
+None of this claims the mechanism was unknown. react.dev's own `memo` reference says a parent
+passing a new function re-renders the child; a shelf of blog posts covers memo failing on
+inline callbacks and object identity ("Fixing memoization-breaking re-renders in React", "The
+Uphill Battle of Memoization"), and the same identity rule is why mutating state in place
+breaks updates. That is folklore, and it is old.
+
+What the search did not find in that folklore: the counting. A count per interaction put in a
+table, a suite staying green while the count moves from 0 to 500, a budget that fails when it
+moves, the two-sided coin (a new object costs; the same object mutated lies). Prior art for
+"memo is brittle" is abundant; prior art for "count it and hold the promise to the count" we
+did not find. This repo is that missing measurement, not a new bug.
+
 ## What the numbers are
 
 **render calls** = the sum of how many times each component in the tree rendered during one
