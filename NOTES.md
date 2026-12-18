@@ -1,5 +1,7 @@
 # Notes · the meters in `src/scratch`
 
+*Go in to learn React. Go out with numbers not adding up.*
+
 This began as a question about a word in Held-Thing's documentation and grew into nine
 measurement columns. It lives in its own directory: the app being measured sits in `src/`
 together with its own tests, and all the meters sit in `src/scratch/`. Nothing is committed
