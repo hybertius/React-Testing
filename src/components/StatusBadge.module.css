@@ -1,0 +1,3 @@
+.badge { display: inline-block; padding: 0.15rem 0.5rem; border-radius: 2px; border: 1px solid currentColor; font-size: 0.68rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; }
+.available { background: #dff3ec; color: #0f5132; }
+.loaned { background: #fbe4d5; color: #8a2c0d; }
