@@ -273,8 +273,14 @@ cannot lie about. Two `it` run in 1.3 s.
 
 ## Why the tests were green
 
-The 131 behaviour tests were true the whole time — the suite is gone from this repo now, removed with the rest of the exercise scaffold, but it was the yardstick while the columns were measured. None of the nine columns breaks a single
-behaviour test, and none *needs* to: the card shows the right emoji, the right price, the right
+The 131 behaviour tests were true the whole time — the suite is gone from this repo now, removed
+with the rest of the exercise scaffold, but it was the yardstick while the columns were
+measured. It was also where the inspection started: the suite stayed green through every
+column, and the question that made us look was why. *The tests were green for a reason*, and
+a suite that cannot tell a click that renders once from one that renders 4,000 is not measuring
+the thing that costs.
+
+None of the nine columns breaks a single behaviour test, and none *needs* to: the card shows the right emoji, the right price, the right
 heart, the right loan list — in all nine. The suite asserts **the outcome in the DOM**, and the
 outcome is identical. Cost is not an outcome.
 
