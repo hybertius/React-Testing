@@ -3,14 +3,13 @@
 *Go in to learn React. Go out with numbers not adding up.*
 
 This began as a question about a word in Held-Thing's documentation and grew into nine
-measurement columns. It lives in its own directory: the app being measured sits in `src/`
-together with its own tests, and all the meters sit in `src/scratch/`. Nothing is committed
-yet.
+measurement columns. The app being measured sits in `src/`, and all the meters sit in
+`src/scratch/`.
 
 **This is a two-person document.** It was written by Sloth and Qoder together, in turns: he
 asked the questions, read the words, and decided what would be measured; I built the meters
-and wrote down what they said. None of the columns exists without the other. Nothing here is
-published, shared, or moved without the two of us deciding it together.
+and wrote down what they said. None of the columns exists without the other. It is published
+as finished — `hybertius/React-Testing`, December 2026 — by the two of us.
 
 Run: `npx vitest run` (the meters, 34 tests) · `npx vitest run src/scratch` ·
 `node src/scratch/membership.mjs` · `node src/scratch/browser/measure.mjs --throttle=6` (also `--dev`)
